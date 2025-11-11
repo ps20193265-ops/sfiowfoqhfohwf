@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Advanced Demo — Cool Transitions</title>
+        <meta name="description" content="A small demo site with smooth transitions and interactive effects">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="brand">Advanced Demo</div>
+            <nav class="nav">
+                <a href="#hero">Home</a>
+                <a href="#features">Features</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        </header>
+
+        <main>
+            <section id="hero" class="hero">
+                <div class="hero-inner">
+                    <h1 class="headline">Beautiful transitions, delightful interactions</h1>
+                    <p class="subhead">A tiny demo showing CSS-driven motion, scroll reveal, and interactive UI.</p>
+                    <div class="hero-cta">
+                        <a href="#features" class="btn">Explore features</a>
+                        <a href="#gallery" class="btn ghost">View gallery</a>
+                    </div>
+                </div>
+
+                <!-- Decorative floating blobs -->
+                <div class="blobs" aria-hidden="true">
+                    <svg class="blob b1" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <g transform="translate(100 100)">
+                            <path d="M44.7,-59.1C58.1,-48.1,69,-34.2,71.8,-19.4C74.6,-4.6,69.3,11,60.3,23.7C51.2,36.4,38.4,46.2,24.2,55.5C9.9,64.8,-5.9,73.6,-21.6,71.9C-37.3,70.2,-52.8,58.1,-63.1,42.2C-73.4,26.3,-78.6,6.6,-75.4,-11.5C-72.2,-29.6,-60.6,-46,-45.2,-57.6C-29.8,-69.2,-14.9,-76,1.3,-77.4C17.5,-78.9,35,-74.9,44.7,-59.1Z"/>
+                        </g>
+                    </svg>
+                    <svg class="blob b2" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <g transform="translate(100 100)">
+                            <path d="M29.5,-45.1C41.6,-34.8,55.1,-27.9,60.7,-16.7C66.2,-5.6,63.8,9.1,55.9,20.6C48,32.2,34.6,40.6,20.6,47.6C6.6,54.6,-8,60.2,-21.4,56.7C-34.8,53.3,-47.1,40.6,-52.4,25.8C-57.6,11.1,-55.9,-6,-48.1,-20.1C-40.3,-34.2,-26.3,-45.3,-10.3,-50.1C5.8,-54.8,23.1,-53.4,29.5,-45.1Z"/>
+                        </g>
+                    </svg>
+                </div>
+            </section>
+
+            <section id="features" class="section features reveal">
+                <div class="container">
+                    <h2 class="section-title">Features</h2>
+                    <div class="cards">
+                        <article class="card">
+                            <h3>Smooth Scroll</h3>
+                            <p>Native-like smooth navigation with elegant easing.</p>
+                        </article>
+                        <article class="card">
+                            <h3>Scroll Reveal</h3>
+                            <p>Elements slide and fade into view as you scroll.</p>
+                        </article>
+                        <article class="card">
+                            <h3>Interactive Gallery</h3>
+                            <p>Grid with hover transforms and a lightweight modal.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="gallery" class="section gallery reveal">
+                <div class="container">
+                    <h2 class="section-title">Gallery</h2>
+                    <div class="grid">
+                        <div class="tile" data-title="Aurora" style="background-image:linear-gradient(135deg,#7b2ff7,#2af598)"></div>
+                        <div class="tile" data-title="Sail" style="background-image:linear-gradient(135deg,#ffd89b,#19547b)"></div>
+                        <div class="tile" data-title="Pulse" style="background-image:linear-gradient(135deg,#ff5f6d,#ffc371)"></div>
+                        <div class="tile" data-title="Ocean" style="background-image:linear-gradient(135deg,#2193b0,#6dd5ed)"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section contact reveal">
+                <div class="container narrow">
+                    <h2 class="section-title">Get in touch</h2>
+                    <form class="contact-form">
+                        <label>
+                            <span>Name</span>
+                            <input type="text" name="name" placeholder="Your name">
+                        </label>
+                        <label>
+                            <span>Email</span>
+                            <input type="email" name="email" placeholder="you@example.com">
+                        </label>
+                        <label>
+                            <span>Message</span>
+                            <textarea name="message" rows="4" placeholder="Say hello..."></textarea>
+                        </label>
+                        <div class="form-actions">
+                            <button class="btn" type="submit">Send</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <small>© 2025 Advanced Demo — Made with transitions ✨</small>
+            </div>
+        </footer>
+
+        <!-- Gallery modal -->
+        <div id="modal" class="modal" aria-hidden="true">
+            <div class="modal-backdrop"></div>
+            <div class="modal-content">
+                <button class="modal-close" aria-label="Close">✕</button>
+                <div class="modal-body"></div>
+                <div class="modal-caption"></div>
+            </div>
+        </div>
+
+        <!-- Custom cursor -->
+        <div class="cursor" aria-hidden="true"></div>
+
+        <script src="main.js" defer></script>
+    </body>
+</html>
